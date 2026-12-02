@@ -1,2 +1,2 @@
-# Pertemuan10/Jadwal pemakaian lab
+# Jadwal pemakaian lab
 Proyek Tugas Kelompok PWEB
