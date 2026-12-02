@@ -12,7 +12,7 @@ $data = [
     ["id" => "J08", "lab" => "Lab Jaringan",      "kegiatan" => "Ujian Sertifikasi",           "hari" => "Jumat",  "jam" => 8,  "durasi" => 2, "peserta" => 12],
     ["id" => "J09", "lab" => "Lab Dasar",         "kegiatan" => "Asistensi Praktikum",         "hari" => "Kamis",  "jam" => 16, "durasi" => 2, "peserta" => 10],
     ["id" => "J10", "lab" => "Lab Tenaga",        "kegiatan" => "Penelitian Skripsi",          "hari" => "Jumat",  "jam" => 13, "durasi" => 3, "peserta" => 6],
-    ["id" => "J10", "lab" => "Lab Robotika",      "kegiatan" => "Praktikum IoT",               "hari" => "Rabu",   "jam" => 15, "durasi" => 3, "peserta" => 30],
+    ["id" => "J11", "lab" => "Lab Robotika",      "kegiatan" => "Praktikum IoT",               "hari" => "Rabu",   "jam" => 15, "durasi" => 3, "peserta" => 30],
 ];
 
 function statusPemakaian(int $peserta, int $kapasitas = 30): string {
