@@ -127,26 +127,30 @@ function validasi(array $in): array {
 }
 
 // ---- kerangka halaman ----
-function awal(string $judul): void { ?>
+function awal(string $judul): void {
+    $halaman = basename($_SERVER['SCRIPT_NAME']); // untuk menandai menu aktif
+?>
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="UTF-8">
 <title><?= e($judul) ?> - Jadwal Pemakaian Lab</title>
 <style>
 body{font-family:Arial,sans-serif;margin:20px;color:#222}
-nav a{margin-right:12px}
+nav a{margin-right:6px;padding:6px 12px;border-radius:6px;text-decoration:none;color:#1a56db}
+nav a:hover{background:#e8eefc}
+nav a.aktif{background:#1a56db;color:#fff;font-weight:bold}
 .ok{background:#e6f4ea;border:1px solid #9bd0a7;padding:6px 10px}
 .err{background:#fdecea;border:1px solid #e3a09a;padding:6px 10px}
 small{color:#b00020}
 td,th{padding:4px 8px}
 </style></head><body>
 <nav>
-<a href="index.php">Jadwal</a>
-<a href="tambah.php">Tambah jadwal</a>
-<a href="pengaturan.php">Pengaturan</a>
+<a href="index.php" <?= $halaman === 'index.php' ? 'class="aktif" aria-current="page"' : '' ?>>Jadwal</a>
+<a href="tambah.php" <?= $halaman === 'tambah.php' ? 'class="aktif" aria-current="page"' : '' ?>>Tambah jadwal</a>
+<a href="pengaturan.php" <?= $halaman === 'pengaturan.php' ? 'class="aktif" aria-current="page"' : '' ?>>Pengaturan</a>
 <?php if (isset($_SESSION['user'])): ?>
 <a href="logout.php">Logout (<?= e($_SESSION['user']) ?>)</a>
 <?php else: ?>
-<a href="login.php">Login</a>
+<a href="login.php" <?= $halaman === 'login.php' ? 'class="aktif" aria-current="page"' : '' ?>>Login</a>
 <?php endif; ?>
 </nav><hr>
 <?php }
