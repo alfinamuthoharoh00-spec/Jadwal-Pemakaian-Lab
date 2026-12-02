@@ -24,7 +24,7 @@ $dataAwal = [
     ["id" => "J08", "lab" => "Lab Jaringan",       "kegiatan" => "Ujian Sertifikasi",           "hari" => "Jumat",  "jam" => 8,  "durasi" => 2, "peserta" => 12, "peralatan" => ["Komputer"]],
     ["id" => "J09", "lab" => "Lab Dasar",          "kegiatan" => "Asistensi Praktikum",         "hari" => "Kamis",  "jam" => 16, "durasi" => 2, "peserta" => 10, "peralatan" => []],
     ["id" => "J10", "lab" => "Lab Tenaga",         "kegiatan" => "Penelitian Skripsi",          "hari" => "Jumat",  "jam" => 13, "durasi" => 3, "peserta" => 6,  "peralatan" => ["Osiloskop"]],
-    ["id" => "J11", "lab" => "Lab Robotika",       "kegiatan" => "Praktikum IoT",               "hari" => "Rabu",   "jam" => 15, "durasi" => 3, "peserta" => 30, "peralatan" => ["Catu Daya"]],
+    ["id" => "J11", "lab" => "Lab Robotika",       "kegiatan" => "Praktikum IoT",               "hari" => "Rabu",   "jam" => 15, "durasi" => 3, "peserta" => 30, "peralatan" => ["Catu daya"]],
 ];
 $_SESSION['data'] ??= $dataAwal;
 
